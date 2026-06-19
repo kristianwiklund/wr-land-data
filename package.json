@@ -1,0 +1,15 @@
+{
+  "name": "@kristianwiklund/wr-land-data",
+  "version": "1.0.0",
+  "description": "GSHHG h-tier land edge index data for signalk-weather-routing",
+  "author": "Kristian Wiklund",
+  "license": "LGPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kristianwiklund/wr-land-data.git"
+  },
+  "files": [
+    "data/edge-index.bin.gz",
+    "data/dilated-edge-index.bin.gz"
+  ]
+}
